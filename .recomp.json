@@ -1,0 +1,22 @@
+{
+  "game": "Harukanaru Augusta",
+  "wikidata": "Q3338898",
+  "original": [
+    {
+      "region": "Japan",
+      "revision": "Windows 95, T&E Soft 1998 (MASTERS.EXE)"
+    }
+  ],
+  "system": "Windows",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "Harukanaru Augusta for Wii",
+  "approach": "The x86 Windows program and its game modules statically recompiled to C, with a Win32 compatibility layer; the course view and frame composite on the GPU as GX textures, the hole flyover AVIs drawn by GX, MIDI music from a built-in SoundFont synthesiser",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. One to four players taking turns; Wii Remote pointer, Classic Controller and GameCube controller; English subtitles for the commentary and English captions for the Japanese-only menus; an optional English voice pack.",
+  "tags": ["t&e soft", "golf", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "augusta.zip", "in": "release", "format": "zip" }]
+}
